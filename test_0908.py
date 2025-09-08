@@ -3,7 +3,7 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
-import koreanize_matplotlib  # 한글/마이너스 자동 설정
+#import koreanize_matplotlib  # 한글/마이너스 자동 설정
 
 # ---- 한글/마이너스 설정 ----
 plt.rcParams["font.family"] = "NanumGothic"
@@ -132,3 +132,4 @@ with c2:
                 pass
         plt.xticks(rotation=15)
         st.pyplot(fig2)
+
